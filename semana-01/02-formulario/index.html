@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de inscripcion</title>
+</head>
+<body>
+
+
+    <header>
+        <h1>formulario de inscripcion</h1>
+    </header>
+
+
+    <form action="">
+
+
+        <fieldset>
+            <legend>Datos personales</legend>
+            <label for="Name">Nombre</label>
+            <input type="text" id="Name" name="Name" required>
+
+      <label for="email">Email</label>
+    <input type="email" id="email" name="email" required>
+
+
+     <label for="tel">Telefono</label>
+    <input type="tel" id="tel" name="tel" >
+
+        </fieldset>
+    
+        <fieldset>
+            <legend>Tu mensaje</legend>
+             <label for="motivo">Motivo</label>
+    <select name="motivo" id="motivo" required>
+        <option value="">Elige una opcion</option>
+        <option value="empleo">oferta de empleo</option>
+    </select> 
+
+    <label for="mensaje">Mensaje</label>
+    <textarea name="mensaje" id="mensaje" rows="5" required minlength="20" ></textarea>
+        </fieldset>
+    
+    <p>
+        <input type="checkbox" name="acepto" id="acepto" required>
+        <label for="acepto">Acepto el tratamiento de mis datos</label>
+    </p>
+
+
+    <button type="submit">Enviar</button>
+
+
+    </form>
+
+      
+
+</body>
+</html>

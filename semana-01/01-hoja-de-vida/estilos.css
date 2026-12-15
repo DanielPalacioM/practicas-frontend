@@ -1,0 +1,43 @@
+h1{
+    color: rgb(219, 98, 11);
+    font-size: 2rem;
+    text-align: center;
+}
+
+
+
+h2, h3{
+    color: rgb(0, 0, 0);
+}
+
+nav a{
+    color: rgb(137, 16, 16);
+    text-decoration: none;
+}
+
+.destacado{
+    font-style: italic;
+    color: rgb(232, 19, 193);
+    font-size: 1.2rem;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+section {
+    border: 2px solid rgb(0, 32, 161);
+    padding: 1rem;
+    margin: 1.5rem;
+}
+
+main{
+    max-width: 60rem;
+    margin: 0 auto;
+    width: 10   0rem;
+    
+}
+
+
+
+

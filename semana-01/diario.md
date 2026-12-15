@@ -3,14 +3,18 @@
 Al cerrar cada día: 3 líneas con lo que aprendiste, en qué te trabaste y cómo lo resolviste.
 
 ## Día 1 — vie 11
+Estructura de un documento y etiquetas semánticas. Me trabé con `main` dentro de `header`, con `li` sin lista y con texto suelto. Lo resolví siguiendo la revisión: cada cosa dentro de su etiqueta.
 
 ## Día 2 — sáb 12
 Puntaje de accesibilidad (Lighthouse):
 
 ## Día 3 — lun 14
+Imágenes con `figure`, tablas y formularios. Me trabé con el `required`: el campo estaba fuera del `form`. Aprendí que el botón solo valida lo que está dentro.
 
 ## Día 4 — mar 15
-Diferencia entre margin y padding, con mis palabras:
+Diferencia entre margin y padding, con mis palabras: el `margin` es el espacio entre objetos (afuera del borde) y el `padding` es el espacio dentro del objeto, entre el contenido y el borde.
+
+Aprendí a conectar el CSS, escribir reglas, usar selectores y el modelo de caja. Me trabé con `nav , a` (la coma afecta a todos los enlaces) y lo corregí usando el espacio: `nav a`.
 
 ## Día 5 — mié 16
 

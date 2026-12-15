@@ -6,6 +6,8 @@
 
 Aquí no hay soluciones: tú escribes todo. Cada día tiene qué estudiar, qué construir y cómo comprobar que lo lograste.
 
+**Apuntes de lo visto:** [apuntes.md](apuntes.md)
+
 ## Estructura de carpetas (la vas creando tú)
 
 ```

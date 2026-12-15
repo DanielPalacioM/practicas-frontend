@@ -1,0 +1,166 @@
+
+
+<!--
+
+la hoja de vida tendra el titulo con el nombre y profesion
+seccion de Quien soy
+contactos (numero, correo, numero auxiliar, linkedin, github(opcional)  )
+estudios(dond estuide, y que grado llegue)
+Proyectos
+stacks 
+
+header ira lo que es el titulo Hoja de vida
+seguido de un h1 de mi nombre y un h2 que es la profesion de un nav donde señale las stacks
+y mis contactos 
+luego un section para todas las secciones despues del titulo seguido de parrafos 
+dond estaran los resumenes, todo esto dentro de un main
+
+y el fotter donde4 estaran mis link o datos y las stacks
+-->
+
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hoja de vida</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header>
+        <h1>Daniel andres palacio mercado</h1>
+        <figure> 
+        <img src="foto.svg" alt="Foto de perfil" width="90" height="90">
+        <figcaption>Foto de perfil</figcaption>
+        </figure>
+        <p class="destacado">Ingeniero en sistemas</p>
+        <nav >
+        <a href="#Perfil">Info basica</a>
+        <a href="#Experiencia">Experiencia</a>
+        <a href="#Educacion">Educacion</a>
+        <a href="#Habilidades">Habilidades</a>
+        <a href="#contactos">Contactos</a>
+        </nav>
+
+    </header>
+
+    <main>
+        <section id="Perfil">
+            <h2>Info basica</h2>
+            <p>Estudiante de Ingeniería de Sistemas próximo a graduarme, especializado en diseño UI/UX y desarrollo frontend para web y mobile. Diseño y desarrollo interfaces completas — desde el concepto visual hasta la implementación en código — trabajando con Figma, Angular e Ionic. Más allá del código, creo identidad de marca: logos, banners, afiches, publicidades y carruseles. Me apasiona que cada interfaz no solo funcione, sino que se vea bien, tenga sentido y genere experiencia. Busco un entorno donde pueda aportar creatividad y técnica al mismo tiempo.</p>
+        </section>
+
+        <section id="Experiencia">
+            <h2>Experiencia</h2>
+
+            <article>
+                <h3>Myanimalog</h3>
+                <p>MyAnimalLog (desplegado)
+ Aplicación móvil de cuidado y seguimiento de mascotas. Diseñé todas las interfaces para la versión usuario y veterinaria, desarrollé los componentes frontend, realicé conexiones a APIs y levanté servicios para las mismas. También diseñé el logo e identidad visual de la marca.
+Rol: UI/UX Designer & Frontend Developer · Brand Designer</p>
+            </article>
+
+            <article>
+                <h3>Proyecto IDER</h3>
+                <p>Proyecto IDER (universitario)
+ Plataforma web para digitalizar el registro y presentación de eventos institucionales, eliminando el proceso físico en papel. Diseñé las interfaces en Figma y desarrollé el frontend completo.</p>
+            </article>
+        </section>
+
+
+        <section id="Educacion">
+            <h2>Educacion</h2>
+            <table>
+                <caption>Niveles de educacion</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Nivel</th>
+                        <th scope="col">Institucion</th>
+                        <th scope="col">Estado</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Bachillerato</td>
+                        <td>I.E. Rosedal</td>
+                        <td>Terminada</td>
+                    </tr>
+                    <tr>
+                    <td>Universidad</td>
+                    <td>Fundacion universitaria unicolombo</td>
+                    <td>En curso</td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </section>
+
+       <section id="Habilidades">
+        <h2>Habilidades</h2>
+        <ul>
+            <li>Diseño:
+                <ul>
+                <li>Figma</li>
+                <li>Canva</li>
+                <li>Diseño grafico basico</li>
+                <li>UI/UX Design</li>
+                <li>Identidad de marca</li>
+                </ul>
+            </li>
+        
+            <li>Desarrollo:
+                <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>ANGULAR</li>
+                <li>JS</li>
+                <li>TS</li>
+                <li>REACT</li>
+                </ul>
+            </li>
+            
+
+            <li>Herramientas
+                <ul>
+                <li>Github</li>
+                <li>Google cloud</li>
+                <li>Git bash</li>
+                </ul>
+            </li>
+        </ul>
+       </section>
+
+       <section id="contactos">
+        <h2>Contactos</h2>
+        <ul>
+            <li>
+                <a href="mailto:correo@ejemplo.com">Escribeme</a>
+            </li>
+            <li>
+                <a href="tel:+570000000000">escribeme</a>
+            </li>
+            <li>
+                <a href="https://github.com/">Github</a>
+            </li>
+            
+            <li>
+                <a href="https://www.linkedin.com/feed/">Linkedin</a>
+            </li>
+            
+            
+        </ul>
+       </section>
+
+    </main>
+
+    <footer>
+        <p>
+            Daniel andres palacio - 2026
+        </p>
+    </footer>
+    
+</body>
+</html>
