@@ -17,6 +17,10 @@ Diferencia entre margin y padding, con mis palabras: el `margin` es el espacio e
 Aprendí a conectar el CSS, escribir reglas, usar selectores y el modelo de caja. Me trabé con `nav , a` (la coma afecta a todos los enlaces) y lo corregí usando el espacio: `nav a`.
 
 ## Día 5 — mié 16
+Variables CSS, estados `:hover` y `:focus`, tipografía y especificidad. Hice el botón con tres estados usando variables.
+Me trabé con: la variable sin los dos puntos (`--morado #4037BE`), todo el estilo dentro de `button:focus` (el botón solo se veía así al seleccionarlo) y el `outline` sin color, que no se veía.
+Lo resolví separando una regla por estado (`button`, `button:hover`, `button:focus`) y dándole color al contorno.
+Repaso del día: 4/10. A reforzar: variable = nombre, dos puntos y valor; `:root` es la raíz de la página; gana `#id` sobre `.clase` sobre etiqueta, sin importar el orden; `:focus` es seleccionado con `Tab` o clic.
 
 ## Día 6 — jue 17 (reto sin IA)
 Lo que logré solo:

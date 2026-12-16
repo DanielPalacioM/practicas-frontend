@@ -1,0 +1,28 @@
+:root{
+
+    --morado: #4037BE;
+    --naranja: #FFB84F;
+}
+
+
+button{
+    background: var(--morado);
+    color: white;
+    padding: 0.7rem 1.5rem;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+button:focus{
+    outline: solid var(--naranja);
+}
+
+button:hover{
+
+    background: var(--naranja);
+    color: black;
+    outline: solid var(--morado);
+}
+

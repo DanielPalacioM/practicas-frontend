@@ -187,3 +187,68 @@ Todo elemento es una caja. De adentro hacia afuera:
 ## 14. Herramientas
 
 - **DevTools → Inspeccionar → Computed:** muestra el padding, el borde y el margin de cada elemento al pasar el mouse.
+
+---
+
+# CSS (Día 5)
+
+## 15. Especificidad (quién gana cuando dos reglas chocan)
+
+| Selector | Fuerza |
+|---|---|
+| `p` (etiqueta) | Baja |
+| `.clase` | Media |
+| `#id` | Alta |
+
+- Gana la regla con **más fuerza**, sin importar el orden en el archivo.
+- Si tienen la **misma fuerza**, gana la que está **más abajo**.
+- Ejemplo: un `<p class="x" id="y">` con reglas `p`, `.x` y `#y` se pinta con el color de `#y`.
+
+## 16. Variables CSS
+
+Guardan un valor con un nombre para reutilizarlo. Se cambian en un solo lugar y se actualiza toda la página.
+
+```css
+:root {
+  --morado: #4037BE;
+  --naranja: #FFB84F;
+}
+button {
+  background: var(--morado);
+}
+```
+
+| Parte | Función |
+|---|---|
+| `:root` | La raíz de la página: las variables funcionan en todo el archivo |
+| `--nombre: valor;` | Define la variable. Lleva dos puntos, como cualquier propiedad |
+| `var(--nombre)` | Usa la variable |
+
+Error común: escribir `--morado #4037BE;` sin los dos puntos. El navegador ignora la línea.
+
+## 17. Estados (pseudoclases)
+
+| Pseudoclase | Cuándo se aplica | Para qué se usa |
+|---|---|---|
+| `:hover` | El mouse está encima | Mostrar que el elemento es interactivo |
+| `:focus` | El elemento está seleccionado, por ejemplo con `Tab` | Accesibilidad: que quien navega con teclado vea dónde está |
+
+Regla práctica: una regla por estado.
+- `button` lleva el estilo normal.
+- `button:hover` solo lo que cambia con el mouse.
+- `button:focus` solo el contorno.
+
+Si todo el estilo se pone dentro de `button:focus`, el botón solo se ve así cuando está seleccionado.
+
+## 18. Propiedades nuevas
+
+| Propiedad | Función |
+|---|---|
+| `font-family` | Fuente. La lista va en orden de preferencia, la última es de respaldo |
+| `line-height` | Espacio entre líneas. Cerca de `1.6` se lee cómodo |
+| `font-weight` | Grosor de la letra: `400` normal, `700` negrita |
+| `outline` | Contorno por fuera del borde. Orden: grosor, estilo y color. Sin color, toma el del texto y puede no verse |
+| `outline-offset` | Espacio entre el borde y el contorno |
+| `border-radius` | Esquinas redondeadas |
+| `cursor: pointer` | El mouse cambia a manita |
+| `transition` | Cambios suaves, por ejemplo `background 0.2s` |
