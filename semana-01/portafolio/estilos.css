@@ -1,0 +1,72 @@
+:root{
+
+    --Azul: rgb(1, 38, 160);
+    --negro: black;
+    --morado: purple;
+}
+
+
+
+* {
+    box-sizing: border-box;
+}
+
+
+.portada{
+
+    text-align: center;
+    max-width: 60rem;
+    margin: 0 auto;
+}
+
+nav{
+    text-align: center;
+}
+
+section{
+    border: 2px solid black;
+    padding: 1rem;
+    margin: 1.5rem;
+}
+
+main{
+    max-width: 60rem;
+    margin: 0 auto;
+}
+
+
+.TitulosSecciones{
+    color: rgb(2, 2, 170);
+    font-style: inherit;
+}
+
+.NombresSeccion{
+    color:brown
+}
+
+button{
+    background: var(--morado);
+    color: white;
+    border: none;
+    border-radius: 12px;
+}
+
+button:hover{
+    background: var(--Azul);
+    color: white;
+    outline: solid var(--negro);
+}
+
+button:focus{
+        outline: solid var(--Azul);
+
+}
+
+footer{
+    text-align: center;
+}
+
+body{
+    font-family: 'Courier New', Courier, monospace;
+    line-height: normal;
+}

@@ -23,5 +23,7 @@ Lo resolví separando una regla por estado (`button`, `button:hover`, `button:fo
 Repaso del día: 4/10. A reforzar: variable = nombre, dos puntos y valor; `:root` es la raíz de la página; gana `#id` sobre `.clase` sobre etiqueta, sin importar el orden; `:focus` es seleccionado con `Tab` o clic.
 
 ## Día 6 — jue 17 (reto sin IA)
-Lo que logré solo:
-Lo que tuve que buscar:
+Entregué el Portafolio v1 (entrega del módulo 1): portada con foto, menú con enlaces internos, sobre mí, proyectos, formulario de contacto y estilos con variables, `:hover` y `:focus`.
+Lo que logré solo: la primera versión de la estructura HTML, las secciones y el contenido.
+Lo que tuve que preguntar o corregir con revisiones: cómo centrar la foto, el `title` dentro del `header`, `button :hover` con un espacio de más, una variable sin definir, `1-5rem` y `1,5rem` en vez de `1.5rem`, el `type` del teléfono, y el campo de nombre y el texto de ejemplo del mensaje.
+Nota de la revisión: 9/10 antes de los últimos arreglos.

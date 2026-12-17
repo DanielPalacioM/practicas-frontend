@@ -252,3 +252,23 @@ Si todo el estilo se pone dentro de `button:focus`, el botón solo se ve así cu
 | `border-radius` | Esquinas redondeadas |
 | `cursor: pointer` | El mouse cambia a manita |
 | `transition` | Cambios suaves, por ejemplo `background 0.2s` |
+
+## 19. Centrar una imagen
+
+Una imagen es un elemento en línea (`inline`): se comporta como una letra dentro de un texto.
+
+| Camino | Cómo |
+|---|---|
+| Como texto | `text-align: center` en la caja que la contiene, no en la imagen |
+| Como caja | `display: block` y `margin: 0 auto` en la imagen |
+
+## 20. Detalles del reto
+
+| Tema | Regla |
+|---|---|
+| `<title>` | Va solo en `head` (nombre de la pestaña). El título visible es `h1` |
+| `button:hover` | Sin espacio. `button :hover` significa "lo que está dentro del botón" |
+| `var(--x)` | La variable debe existir en `:root`; si no, la propiedad no se aplica |
+| Decimales | Con punto: `1.5rem` |
+| Teléfono | `type="tel"` |
+| `textarea` | Lo escrito entre las etiquetas es el valor real. El texto gris de ejemplo es el atributo `placeholder` |
